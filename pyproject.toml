@@ -1,0 +1,19 @@
+[tool.poetry]
+name = "ai-news"
+version = "0.1.0"
+description = ""
+authors = ["Anurag Singh <anurag.singh@bloomreach.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = ">=3.10,<3.13"
+streamlit = "^1.43.2"
+python-dotenv = "^1.0.0"
+litellm = "^1.52.0"
+crewai = "^0.108.0"
+crewai-tools = "^0.38.1"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
